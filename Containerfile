@@ -15,10 +15,11 @@ RUN pip install datascience \
     pytest \
     scikit-learn \
     seaborn \
+    spacy \
     statsmodels 
 
 # Install spaCy, pandas, scikit-learn packages
-RUN mamba install -c conda-forge hypothesis mock spacy && \
+RUN mamba install -c conda-forge hypothesis mock && \
     mamba clean --all
 
 USER $NB_UID
